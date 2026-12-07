@@ -1,0 +1,7 @@
+run,metric,difference vs A (3-seed means),pooled seed std,verdict
+B: Dropout,test_acc,3.9,0.28,reliable
+B: Dropout,gap_train_test,-11.29,0.74,reliable
+C: Augmentation,test_acc,4.05,0.17,reliable
+C: Augmentation,gap_train_test,-16.46,0.43,reliable
+D: Combined,test_acc,2.26,0.31,reliable
+D: Combined,gap_train_test,-17.33,0.55,reliable

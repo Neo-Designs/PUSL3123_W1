@@ -1,0 +1,21 @@
+Metric,Ex 1: MLP,Ex 2: CNN,CNN / MLP
+Trainable layers,3.0,3.0,1.0
+Trainable parameters,1640330.0,60362.0,0.037
+MACs per image,1639680.0,5644288.0,3.442
+Final training loss (running),0.5799,0.3677,0.634
+"Training loss, clean eval",0.5143,0.3279,0.638
+Final validation loss,1.9764,1.0415,0.527
+Minimum validation loss,1.3829,0.8473,0.613
+Epoch of minimum validation loss,5.0,6.0,1.2
+Test loss,1.971,1.0825,0.549
+"Training accuracy, clean eval (%)",81.78,88.83,1.086
+Final validation accuracy (%),51.26,70.64,1.378
+Test accuracy (%),51.24,70.17,1.369
+Test accuracy 95% CI low,50.26,69.27,1.378
+Test accuracy 95% CI high,52.22,71.06,1.361
+Macro F1 (%),51.16,70.18,1.372
+Top-3 accuracy (%),81.33,91.73,1.128
+Gap: clean train - test (pp),30.54,18.66,0.611
+"McNemar: MLP right, CNN wrong",825.0,,
+"McNemar: MLP wrong, CNN right",,2718,
+McNemar p-value,,1.01e-221,

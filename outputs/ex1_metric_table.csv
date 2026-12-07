@@ -1,0 +1,22 @@
+metric,value
+Trainable parameters,1640330.0
+MACs per image,1639680.0
+"Training accuracy, clean eval (%)",81.78
+"Training accuracy, running (%)",79.49
+Validation accuracy (%),51.26
+Test accuracy (%),51.24
+Test accuracy 95% CI low,50.26
+Test accuracy 95% CI high,52.22
+Test error rate (%),48.76
+Macro precision (%),51.68
+Macro recall (%),51.24
+Macro F1 (%),51.16
+Weighted F1 (%),51.16
+Top-2 accuracy (%),70.74
+Top-3 accuracy (%),81.33
+"Training loss, clean eval",0.51
+Validation loss,1.98
+Test loss (cross-entropy),1.97
+Gap: clean train - test (pp),30.54
+Gap: clean train - val (pp),30.52
+Epoch of minimum val loss,5.0

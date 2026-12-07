@@ -1,0 +1,5 @@
+,clean train acc (%),test acc (%),gap (pp),macro F1 (%)
+none (A),88.83,70.17,18.66,70.18
+flip + affine (C),76.64,74.48,2.16,74.33
+flip only,82.72,73.79,8.93,73.74
+affine only,77.89,73.82,4.07,73.74

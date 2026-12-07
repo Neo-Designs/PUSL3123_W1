@@ -1,0 +1,5 @@
+run,L2 norm,mean |w|,max |w|,share of total |w| in top 1% of weights (%)
+A: Baseline,24.08986,0.09282,0.72989,4.15708
+B: Dropout,20.85179,0.0786,0.64245,4.52019
+C: Augmentation,20.48516,0.07498,0.58242,4.79026
+D: Combined,19.28467,0.06998,0.51341,4.7821

@@ -1,0 +1,4 @@
+layer,type,formula,params,share (%)
+features.0,Conv2d,32 x (3 x 3 x 3 + 1),896,1.48
+features.3,Conv2d,64 x (32 x 3 x 3 + 1),18496,30.64
+classifier.1,Linear,4096 x 10 + 10,40970,67.87

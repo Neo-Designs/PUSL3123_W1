@@ -14,7 +14,8 @@ Design rules
   runs can never change the second run.
 * Every metric is computed from predictions on the full evaluation set, never from a sample.
 
-
+Lecture links are given in each docstring (L2/L3 = metrics, regularisation; L4 = optimisation;
+L5 = CNNs; L7 = unsupervised / PCA).
 """
 
 from __future__ import annotations

@@ -1,0 +1,7 @@
+comparison,test acc difference (pp),pooled seed std,verdict
+W2 vs W1,1.89,0.22,reliable
+W3 vs W2,1.1,0.17,reliable
+D2 vs W2,3.21,0.37,reliable
+D3 vs D2,0.13,0.56,within seed noise
+D4 vs D3,-0.96,0.54,within seed noise
+D3 vs W3,2.24,0.46,reliable

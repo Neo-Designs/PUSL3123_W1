@@ -1,0 +1,5 @@
+run,shift 0px,shift 2px,shift 4px,shift 6px,rotate -20deg,rotate -10deg,rotate +10deg,rotate +20deg
+A: Baseline,70.17,61.29,43.6,30.11,46.21,60.3,60.11,46.51
+B: Dropout,74.61,66.35,52.05,36.19,49.0,66.0,66.92,51.24
+C: Augmentation,74.48,69.83,56.84,38.12,56.36,69.51,68.86,54.63
+D: Combined,72.83,68.67,57.54,39.75,56.84,68.92,68.54,55.64

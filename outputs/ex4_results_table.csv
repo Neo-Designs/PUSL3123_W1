@@ -1,0 +1,7 @@
+model,series,conv layers,kernels,params,MACs (M),final train loss,final val acc (%),best val acc (%),best val epoch,test acc (%),test CI low,test CI high,macro F1 (%),clean train acc (%),gap train-test (pp),min val loss epoch,early-stopped test acc (%),GPU train ms / batch,wall s / epoch,receptive field (px),diagnosis
+W1,width,2,"[16, 32]",25578,1.6425,0.6709,68.1,68.52,14,68.15,67.23,69.056,68.0728,78.1778,10.0278,8,68.13,1.922,12.0514,10,overfitting / high variance (large train-test gap)
+W2,width,2,"[32, 64]",60362,5.6443,0.3677,70.64,71.92,10,70.17,69.2657,71.0588,70.1757,88.8289,18.6589,6,71.43,2.367,12.7163,10,overfitting / high variance (large train-test gap)
+W3,width,2,"[64, 128]",157578,20.7258,0.1946,70.4,72.8,8,71.27,70.3751,72.1486,71.0735,93.82,22.55,6,73.25,3.281,13.8494,10,overfitting / high variance (large train-test gap)
+D2,depth,4,"[32, 32, 64, 64]",106538,24.5187,0.1689,72.54,75.54,6,72.98,72.1009,73.8414,73.3327,94.9933,22.0133,6,75.5,4.876,15.9022,16,overfitting / high variance (large train-test gap)
+D3,depth,6,"[32, 32, 32, 64, 64, 64]",152714,43.393,0.2428,74.66,75.7,8,74.25,73.3838,75.0976,74.0878,93.5511,19.3011,7,74.57,7.424,16.1924,22,overfitting / high variance (large train-test gap)
+D4,depth,8,"[32, 32, 32, 32, 64, 64, 64, 64]",198890,62.2674,0.2206,72.84,74.6,10,72.8,71.9192,73.6633,72.8376,94.1356,21.3356,6,73.74,10.024,16.9293,28,overfitting / high variance (large train-test gap)

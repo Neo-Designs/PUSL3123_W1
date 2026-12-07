@@ -1,0 +1,8 @@
+# Tested on Google Colab (T4 GPU), where all of these are preinstalled.
+# Only needed when running outside Colab: pip install -r requirements.txt
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+jupyter>=1.0

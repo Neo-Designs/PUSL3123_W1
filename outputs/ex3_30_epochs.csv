@@ -1,0 +1,4 @@
+,"test acc, 15 ep (%)","test acc, 30 ep (%)","gap, 15 ep (pp)","gap, 30 ep (pp)",min val loss epoch (30 ep)
+A: Baseline,70.17,68.07,18.66,28.08,6.0
+C: Augmentation,74.48,76.29,2.16,3.73,30.0
+D: Combined,72.83,74.69,0.81,2.01,28.0

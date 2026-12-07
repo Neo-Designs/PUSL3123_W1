@@ -1,0 +1,4 @@
+representation,dimensions,silhouette,PC1+PC2 variance (%)
+Raw pixels,3072,-0.0666,39.81
+MLP hidden layer,128,-0.0596,22.68
+CNN features,4096,-0.0541,6.18

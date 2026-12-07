@@ -1,0 +1,5 @@
+model,"epoch-1 grad norm, first conv","epoch-1 grad norm, last conv",first / last ratio,epoch-1 training loss
+W2,1.04035,1.24639,0.8347,1.37469
+D2,1.2873,0.70686,1.82115,1.41938
+D3,1.22601,0.69054,1.77543,1.55637
+D4,1.16199,0.6082,1.91054,1.66803

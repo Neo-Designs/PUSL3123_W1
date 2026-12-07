@@ -76,4 +76,4 @@ Extensions never change the official numbers. Set `RUN_EXTENSIONS = False` in ea
 
 ## References for code
 
-Model definitions and training loops follow the module's lab notebooks and the PyTorch tutorials (Paszke et al., 2019). Generative AI tools were used in an assistive role, including help with code structure, review and documentation, as declared in the signed AI declaration appendix of the report. Every line was checked, run and understood by the group.
+Model definitions and training loops follow the module's lab notebooks and the PyTorch tutorials (Paszke et al., 2019). Generative AI tools were used as declared in the AI declaration appendix of the report. Every line was checked, run and understood by the group.
